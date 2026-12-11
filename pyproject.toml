@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "landinglint"
+version = "0.1.0"
+description = "Free static landing page audit and CRO lint: conversion, metadata, page-speed hints, tracking and accessibility checks on local HTML — no API key, no account"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Sameer Alam" }]
+requires-python = ">=3.11"
+dependencies = []
+keywords = ["landing-page", "cro", "conversion-rate-optimisation", "audit", "lint", "page-speed", "ppc", "html", "ci"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Office/Business",
+    "Topic :: Software Development :: Quality Assurance",
+]
+
+[project.scripts]
+landinglint = "landinglint.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Crynge/landinglint"
+
+[tool.setuptools.packages.find]
+where = ["src"]
